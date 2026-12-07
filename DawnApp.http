@@ -1,0 +1,6 @@
+@DawnApp_HostAddress = http://localhost:5116
+
+GET {{DawnApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
