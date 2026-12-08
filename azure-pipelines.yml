@@ -5,8 +5,7 @@ pool:
   vmImage: 'ubuntu-latest'
 
 variables:
-  azureSubscription: 'your-service-connection-name'
-  webAppName: 'dicastro'
+ - group: infra-secrets
 
 steps:
 - task: UseDotNet@2
@@ -33,6 +32,19 @@ steps:
     command: 'publish'
     publishWebProjects: true
     arguments: '--configuration Debug --output $(Build.ArtifactStagingDirectory)'
+
+- task: AzureResourceManagerTemplateDeployment@3
+  displayName: 'Deploy Bicep Infrastructure'
+  inputs:
+    deploymentScope: 'Resource Group'
+    azureResourceManagerConnection: '$(azureSubscription)'
+    subscriptionId: '$(subscriptionId)'
+    action: 'Create Or Update Resource Group'
+    resourceGroupName: '$(resourceGroupName)'
+    location: '$(location)'
+    templateLocation: 'Linked artifact'
+    csmFile: '$(System.DefaultWorkingDirectory)/main.bicep'
+    deploymentMode: 'Incremental'
 
 - task: AzureWebApp@1
   displayName: 'Deploy to Azure Web App'
