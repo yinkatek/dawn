@@ -1,5 +1,5 @@
 param location string = resourceGroup().location
-param appName string = 'dicastro'
+param appName string = 'dicastro' //check
 param targetResourceGroup string = 'dicastro-rg' 
 param skuName string = 'B1'
 
