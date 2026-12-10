@@ -1,5 +1,5 @@
 param location string = resourceGroup().location
-param appName string = 'dawn'
+param appName string = 'dawnresource'
 param targetResourceGroup string = 'dawn-rg'
 param skuName string = 'B1'
 
