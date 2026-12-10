@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DawnApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8574c33bead3e54222ced403365fdabbbb6e88d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+407434cc6b5c18db6db6b8f318d25bf2177f8afd")]
 [assembly: System.Reflection.AssemblyProductAttribute("DawnApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DawnApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
