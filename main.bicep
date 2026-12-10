@@ -1,6 +1,7 @@
 param location string = resourceGroup().location
 param appName string = 'dawn'
 param targetResourceGroup string = 'dawn-rg'
+param skuName string = 'B1'
 
 resource appServicePlan 'Microsoft.Web/serverfarms@2022-03-01' = {
   name: '${appName}-plan'
